@@ -56,14 +56,13 @@ python src/preprocess.py --data_root data --vocab_size 10000 --seq_lens 25 50 10
 ```bash
 python src/train.py   --data_root data --results_root results   --architecture lstm --activation relu --optimizer adam   --seq_len 50 --batch_size 32 --hidden_size 64 --num_layers 2   --dropout 0.5 --embedding_dim 100 --epochs 5 --grad_clip 1.0
 ```
-### Each run logs:
+### Each run_* folder stores
 
-- Test accuracy and F1-score
+Loss logs (loss_log.csv) – per-epoch training and validation losses,training and validation accuracies, training and validation F1, and training time per epoch
 
-- Average training time per epoch
+Checkpoint (best.pt) – model weights saved at the best validation F1
 
-- Training and validation loss curves
-- Results are automatically appended to results/metrics.csv
+Results are automatically appended to results/metrics.csv
 
 ## Evaluate (recompute on saved test split)
 ```bash
