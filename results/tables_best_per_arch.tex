@@ -1,0 +1,9 @@
+\begin{tabular}{lllrlrrr}
+\toprule
+Architecture & Activation & Optimizer & SeqLen & Clip & Accuracy & F1 & EpochTime(s) \\
+\midrule
+bilstm & relu & adam & 100 & 0 & 0.8068 & 0.8063 & 41.6100 \\
+lstm & relu & rmsprop & 100 & 1.0 & 0.8096 & 0.8096 & 25.4300 \\
+rnn & relu & rmsprop & 25 & 1.0 & 0.6849 & 0.6848 & 78.2900 \\
+\bottomrule
+\end{tabular}

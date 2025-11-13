@@ -1,0 +1,9 @@
+# Ignore large intermediate files
+__pycache__/
+*.pt
+*.pkl
+*.zip
+*.tar
+*.log
+data/*.pt
+results/run_*/
